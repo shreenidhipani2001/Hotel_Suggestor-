@@ -1,0 +1,59 @@
+.wrap {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.scrollOuter {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 0.25rem 0.25rem 1rem;
+}
+
+.scroll {
+  display: flex;
+  gap: 1.25rem;
+  width: max-content;
+  margin-inline: auto;
+  align-items: stretch;
+  scroll-snap-type: x proximity;
+}
+
+.scroll > * {
+  scroll-snap-align: center;
+}
+
+.moreCard {
+  flex: 0 0 min(280px, 80vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 2rem 1.5rem;
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.moreDots {
+  font-size: 1.5rem;
+  letter-spacing: 0.2em;
+  color: var(--color-text-light);
+}
+
+.moreBtn {
+  padding: 0.65rem 1.5rem;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 600;
+  cursor: not-allowed;
+  opacity: 0.7;
+}

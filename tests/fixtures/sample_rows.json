@@ -1,0 +1,49 @@
+[
+  {
+    "name": "Jalsa",
+    "address": "942, 21st Main Road, 2nd Stage, Banashankari, Bangalore",
+    "location": "Banashankari",
+    "cuisines": "North Indian, Mughlai, Chinese",
+    "rate": "4.1/5",
+    "approx_cost(for two people)": "800",
+    "votes": 775,
+    "rest_type": "Casual Dining",
+    "url": "https://example.com/jalsa"
+  },
+  {
+    "name": "Invalid Place",
+    "address": "",
+    "location": "Nowhere",
+    "cuisines": "Italian",
+    "rate": "4.0/5",
+    "approx_cost(for two people)": "600",
+    "votes": 10
+  },
+  {
+    "name": "No Rating Cafe",
+    "address": "10 Street, Koramangala, Bangalore",
+    "location": "Koramangala",
+    "cuisines": "Cafe",
+    "rate": "NEW",
+    "approx_cost(for two people)": "300",
+    "votes": 5
+  },
+  {
+    "name": "Duplicate Test",
+    "address": "1 Road, Bangalore",
+    "location": "Area A",
+    "cuisines": "Chinese",
+    "rate": "3.5/5",
+    "approx_cost(for two people)": "500",
+    "votes": 20
+  },
+  {
+    "name": "Duplicate Test",
+    "address": "1 Road, Bangalore",
+    "location": "Area A",
+    "cuisines": "Chinese",
+    "rate": "4.5/5",
+    "approx_cost(for two people)": "500",
+    "votes": 100
+  }
+]

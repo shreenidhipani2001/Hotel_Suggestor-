@@ -1,0 +1,41 @@
+:root {
+  --color-bg: #fdfbf7;
+  --color-bg-alt: #f0f4f8;
+  --color-surface: #ffffff;
+  --color-footer: #dee7eb;
+  --color-primary: #a53733;
+  --color-primary-hover: #8b2e2b;
+  --color-primary-muted: rgba(165, 55, 51, 0.12);
+  --color-accent-orange: #c4783a;
+  --color-accent-peach: #f5e6d8;
+  --color-text: #1a1a1a;
+  --color-text-muted: #5c5c5c;
+  --color-text-light: #8a8a8a;
+  --color-border: #e8e4de;
+  --color-summary-bg: #e8f1f5;
+  --color-rating-bg: #e8f5e9;
+  --color-rating-text: #2e7d32;
+  --color-warning-bg: #fff4e6;
+  --color-warning-border: #f0c878;
+  --color-warning-text: #6b4a12;
+  --color-error-bg: #fde8e4;
+  --color-error-border: #f0b8ad;
+  --color-error-text: #6b2d22;
+  --color-info-bg: #f3f4f6;
+  --color-info-text: #4b5563;
+
+  --font-serif: "Playfair Display", "Georgia", serif;
+  --font-sans: "Inter", "DM Sans", system-ui, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 4px 24px rgba(26, 26, 26, 0.06);
+  --shadow-soft: 0 2px 12px rgba(26, 26, 26, 0.04);
+
+  --max-width: 1120px;
+  --header-height: 64px;
+}

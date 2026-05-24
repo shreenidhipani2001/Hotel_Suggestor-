@@ -1,0 +1,15 @@
+{
+  "summary": "Two excellent Italian options in Bangalore within your medium budget.",
+  "recommendations": [
+    {
+      "restaurant_id": "r1",
+      "rank": 1,
+      "explanation": "Highly rated Italian restaurant in Koramangala matching your medium budget and 4.0+ rating preference."
+    },
+    {
+      "restaurant_id": "r4",
+      "rank": 2,
+      "explanation": "Another strong Italian pick in the same area with solid ratings."
+    }
+  ]
+}

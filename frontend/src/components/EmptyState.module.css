@@ -1,0 +1,36 @@
+.wrap {
+  padding: 3rem 1.5rem;
+  text-align: center;
+  background: var(--color-surface);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+}
+
+.message {
+  margin: 0 0 1.25rem;
+  color: var(--color-text-muted);
+}
+
+.tips {
+  margin: 0 auto;
+  padding-left: 1.25rem;
+  max-width: 340px;
+  text-align: left;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.tips li {
+  margin-bottom: 0.35rem;
+}

@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+
+# Data artifacts (large; re-create via scripts/ingest.py)
+data/processed/*.parquet
+data/raw/
+
+# Hugging Face cache
+.cache/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
