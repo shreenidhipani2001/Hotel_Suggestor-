@@ -602,7 +602,7 @@ zomato-milestone/
 ├── .env.example
 ├── requirements.txt
 └── README.md
-
+ 
 Technology Stack (production)
 Concern
 Choice
